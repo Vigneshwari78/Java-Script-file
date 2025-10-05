@@ -1,0 +1,29 @@
+.calculator{
+    width: 30vw;
+    height: 70vh;
+    border: 1px solid;
+    display: grid;
+    margin: auto;
+    position: relative;
+    gap: 5px;
+    padding: 5px;
+    border-radius: 5px;
+}
+.calculator>.form-group{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+.calculator>.form-group>button{
+    width:25%;
+    border: none;
+    border-radius: 5px;
+}
+.evaluate{
+    background-color: rgb(32, 32, 97);
+    border: none;
+}
+.input{
+    text-align: end;
+    font-size: 20px;
+}

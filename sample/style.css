@@ -1,0 +1,35 @@
+/**{
+    padding: 0px;
+    margin: 0px;
+    background-color:lavenderblush;
+}
+.label{
+    display: block;
+}
+#main{
+    text-align: center;
+    padding-top: 250px;
+    font-size: 20px;
+}
+#para{
+    font-weight: 700;
+    font-size: 20px;
+    padding: 8px;
+    margin: 8px;
+}
+#paragraph{
+     font-weight: 700;
+    font-size: 20px;
+    padding: 8px;
+    margin: 8px;
+}*********************************************/
+#button{
+    text-align: center;
+    display: block;
+    padding: 20px;
+    margin: 10px;
+}
+.buttonHover{
+    background-color: black;
+    color: white;
+}
